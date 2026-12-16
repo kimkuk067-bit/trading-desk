@@ -2,6 +2,14 @@
 
 **현물과 선물 시세를 구분하고, 여러 종목의 차트를 같은 작업공간에서 비교하는 개인용 거래 분석 도구**
 
+![ETHUSDT, BTCUSDT, SOLUSDT, XRPUSDT 현물 차트와 종목 탐색 목록](assets/product.jpg)
+
+*현물 화면의 4분할 구성입니다. 각 차트에서 종목, 시간 주기와 지표를 독립적으로 설정할 수 있습니다.*
+
+## 차트 분석과 모의 체결
+
+[Market Atlas](https://github.com/kimkuk067-bit/market-atlas-v2)에서 관심 종목을 좁힌 뒤에는 개별 종목의 가격과 거래량, 지표를 함께 확인합니다. 저는 이 과정에서 반복해서 사용하는 기능을 골라 종목 탐색, 차트 비교, 설정 저장과 복원을 한 화면에 구성했습니다.
+
 ```mermaid
 flowchart TD
 B["현물과 선물을 구분한 4분할 차트"] --> E["백테스트 진입 조건 평가"]
@@ -17,12 +25,6 @@ class K result
 classDef gate fill:#fff1d6,stroke:#b47412,color:#4a3106
 classDef result fill:#d7f5ed,stroke:#16796c,color:#073d37
 ```
-
-[Market Atlas](https://github.com/kimkuk067-bit/market-atlas-v2)에서 관심 종목을 좁힌 뒤에는 개별 종목의 가격과 거래량, 지표를 함께 확인합니다. 저는 이 과정에서 반복해서 사용하는 기능을 골라 종목 탐색, 차트 비교, 설정 저장과 복원을 한 화면에 구성했습니다.
-
-![ETHUSDT, BTCUSDT, SOLUSDT, XRPUSDT 현물 차트와 종목 탐색 목록](assets/product.jpg)
-
-*현물 화면의 4분할 구성입니다. 각 차트에서 종목, 시간 주기와 지표를 독립적으로 설정할 수 있습니다.*
 
 ## 투자 연구를 거래 화면에 옮긴 기준
 
